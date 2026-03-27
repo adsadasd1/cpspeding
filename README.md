@@ -13,10 +13,15 @@ A lightweight and minimalist Click-Per-Second (CPS) counter developed in Python.
 - **Linux Optimized:** Developed and tested on **Void Linux**.
 
 ## 🛠️ Installation & Usage
-To run this application, ensure you have Python 3 installed on your system.
+To run this application, ensure you have Python 3 and the required libraries installed.
 
-1. Clone or download this repository.
-2. Open your terminal and navigate to the project folder.
-3. Run the following command:
+### 1. Install Dependencies
+You need `customtkinter` and `tkinter` (on Linux). Run these commands:
+
 ```bash
-python3 "app (py)/cpspeding.py"
+# Install the UI library
+pip install customtkinter --break-system-packages
+
+# For Void Linux users (to ensure tkinter is present)
+sudo xbps-install -S python3-tkinter
+Open your terminal and run -->> python3 "app (py)/cpspeding.py"
